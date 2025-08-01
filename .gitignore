@@ -33,6 +33,8 @@ Thumbs.db
 # Logs
 logs
 *.log
+test_logs/
+test_results/
 
 # Runtime data
 pids
@@ -85,3 +87,65 @@ jspm_packages/
 
 # TernJS port file
 .tern-port
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test files
+test_logs/
+test_results/
+*.test.log
+*.spec.log
+
+# Cache directories
+.cache/
+cache/
+*.cache
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
+.atom/
+.brackets.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
